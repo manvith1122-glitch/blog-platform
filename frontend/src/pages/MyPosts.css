@@ -1,0 +1,16 @@
+.my-posts-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 32px; }
+.my-posts-header h1 { font-size: 32px; }
+.my-posts-list { display: flex; flex-direction: column; gap: 12px; }
+.my-post-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius); transition: all 0.2s; }
+.my-post-row:hover { border-color: var(--border); }
+.my-post-info { flex: 1; min-width: 0; }
+.my-post-status-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); margin-bottom: 6px; }
+.status-dot { width: 6px; height: 6px; border-radius: 50%; }
+.status-dot.published { background: var(--success); }
+.status-dot.draft { background: var(--warning); }
+.my-post-title { font-size: 17px; font-weight: 600; margin-bottom: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.my-post-title a { text-decoration: none; color: var(--text-primary); transition: color 0.2s; }
+.my-post-title a:hover { color: var(--accent); }
+.my-post-meta { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--text-muted); }
+.my-post-actions { display: flex; gap: 8px; flex-shrink: 0; }
+@media (max-width: 640px) { .my-post-row { flex-direction: column; align-items: flex-start; } .my-post-actions { width: 100%; } .my-post-actions .btn { flex: 1; justify-content: center; } }

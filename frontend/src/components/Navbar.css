@@ -1,0 +1,37 @@
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: rgba(13,13,26,0.92); backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(108,99,255,0.15); height: 64px;
+}
+.navbar-inner {
+  max-width: 1200px; margin: 0 auto; padding: 0 20px;
+  height: 100%; display: flex; align-items: center; gap: 32px;
+}
+.navbar-brand { display: flex; align-items: center; gap: 8px; text-decoration: none; flex-shrink: 0; }
+.brand-icon { font-size: 18px; color: var(--accent); }
+.brand-name { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--text-primary); }
+.navbar-links { display: flex; align-items: center; gap: 8px; flex: 1; }
+.nav-link { text-decoration: none; padding: 6px 12px; border-radius: 6px; color: var(--text-secondary); font-size: 14px; font-weight: 500; transition: all 0.2s; }
+.nav-link:hover, .nav-link.active { color: var(--text-primary); background: var(--accent-soft); }
+.navbar-user { position: relative; margin-left: auto; }
+.navbar-auth { display: flex; gap: 8px; margin-left: auto; }
+.user-menu-trigger { display: flex; align-items: center; gap: 8px; cursor: pointer; padding: 4px 8px; border-radius: 8px; transition: background 0.2s; }
+.user-menu-trigger:hover { background: var(--accent-soft); }
+.username-label { font-size: 14px; font-weight: 500; }
+.chevron { font-size: 10px; color: var(--text-muted); }
+.user-dropdown {
+  position: absolute; top: calc(100% + 8px); right: 0;
+  background: var(--bg-elevated); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 8px; min-width: 180px;
+  box-shadow: var(--shadow); animation: dropIn 0.15s ease;
+}
+@keyframes dropIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+.dropdown-item {
+  display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 6px;
+  text-decoration: none; color: var(--text-primary); font-size: 14px; width: 100%;
+  cursor: pointer; background: none; border: none; text-align: left; transition: background 0.2s;
+}
+.dropdown-item:hover { background: var(--accent-soft); }
+.dropdown-item.danger { color: var(--error); }
+.dropdown-item.danger:hover { background: rgba(239,68,68,0.1); }
+.dropdown-divider { border-top: 1px solid var(--border-subtle); margin: 6px 0; }
